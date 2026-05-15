@@ -35,6 +35,8 @@ public class FullNameParser {
             System.err.println("You can only print 4 things");
             System.exit(-1);
         }
+    }
+}
 
 
 
